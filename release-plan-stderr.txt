@@ -1,0 +1,6 @@
+# Unlabeled Changes
+
+* [#2765](https://github.com/embroider-build/embroider/pull/2765) Enable declarationMap in our base tsconfig ([@ef4](https://github.com/ef4))
+
+
+*Cannot plan release until the above changes are labeled*.
